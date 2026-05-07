@@ -160,6 +160,46 @@
   }
   .hero-meta b { color: var(--text); font-weight: 600; }
 
+  /* Video */
+  .video-wrap {
+    margin-top: 40px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    box-shadow: 0 30px 80px rgba(139,92,246,.25);
+  }
+  .video-wrap::before {
+    content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px;
+    background: var(--grad);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude;
+    opacity: .5; pointer-events: none; z-index: 1;
+  }
+  .video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+  }
+  .video-frame iframe {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    border: 0;
+  }
+  .video-caption {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding: 14px 20px;
+    background: rgba(7,6,13,.6);
+    border-top: 1px solid var(--border);
+    color: var(--text-dim); font-size: 14px;
+  }
+  .video-caption b { color: var(--text); }
+  @media (max-width: 540px) {
+    .video-caption { flex-direction: column; align-items: flex-start; }
+  }
+
   /* Stats strip */
   .stats {
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
@@ -447,6 +487,23 @@
       <span><b>5 שבועות</b> · 8 שעות שבועיות</span>
       <span><b>ראשון בבוקר</b> · 9:00–13:00 בזום</span>
       <span><b>גישה לכל החיים</b> · הקלטות + סלאק</span>
+    </div>
+
+    <div class="video-wrap reveal">
+      <div class="video-frame">
+        <!-- Replace VIDEO_ID with the real YouTube video ID -->
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VIDEO_ID?rel=0&modestbranding=1"
+          title="צפו בסרטון הצצה לקורס Gen AI"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+      <div class="video-caption">
+        <span><b>צפו בסרטון הצצה</b> · קבלו טעימה ממה שמחכה לכן בקורס</span>
+        <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted);">~ 2 דקות</span>
+      </div>
     </div>
 
     <div class="stats reveal">
