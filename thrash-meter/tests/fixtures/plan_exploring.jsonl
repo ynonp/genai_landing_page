@@ -1,0 +1,2 @@
+{"type":"user","message":{"role":"user","content":"how should we structure the parser?"}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"Let's think through this. Actually, the simplest design is a two-pass parser. Hmm, on second thought, a single-pass with lookahead might be cleaner. Actually let me sketch both."}]}}

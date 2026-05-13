@@ -1,0 +1,7 @@
+{
+  "name": "thrash-meter",
+  "version": "0.1.0",
+  "description": "Detects when Claude is going in circles during implementation by counting self-correction markers in each assistant turn. Acts as a passive gauge during planning and a circuit breaker during implementation.",
+  "license": "MIT",
+  "keywords": ["hooks", "observability", "alignment", "self-correction"]
+}

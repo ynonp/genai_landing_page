@@ -1,0 +1,2 @@
+{"type":"user","message":{"role":"user","content":"continue"}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"Wait, actually scratch that. I was wrong, on second thought let me reconsider. Hmm, actually turns out the approach is fine."},{"type":"tool_use","id":"toolu_x","name":"Edit","input":{"file_path":"x.py"}}]}}

@@ -1,0 +1,19 @@
+{
+  "name": "thrash-meter",
+  "owner": { "name": "thrash-meter contributors" },
+  "metadata": {
+    "description": "A thrash detector for Claude Code that watches for self-correction markers and acts as a circuit breaker during implementation.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "thrash-meter",
+      "source": "./plugins/thrash-meter",
+      "description": "Counts self-correction markers (\"actually\", \"wait\", \"hmm\", \"scratch that\"…) in each assistant turn. Renders a passive gauge during planning; tells Claude to stop and re-plan when thrash crosses threshold during implementation.",
+      "version": "0.1.0",
+      "category": "observability",
+      "keywords": ["hooks", "observability", "alignment", "self-correction", "stop-hook"],
+      "license": "MIT"
+    }
+  ]
+}
